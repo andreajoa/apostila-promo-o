@@ -58,6 +58,9 @@ export default async function handler(request, response) {
     const params = new URLSearchParams();
     params.set('mode', 'payment');
     params.set('ui_mode', 'embedded');
+    params.set('branding_settings[display_name]', 'Margareth Almeida');
+    params.set('payment_intent_data[description]', `Margareth Almeida — ${offer.name}`.slice(0, 200));
+    params.set('payment_intent_data[statement_descriptor_suffix]', 'MARGARETH');
     params.set('return_url', `${siteUrl}/sucesso.html?session_id={CHECKOUT_SESSION_ID}`);
     params.set('redirect_on_completion', 'always');
     params.set('locale', 'pt-BR');
