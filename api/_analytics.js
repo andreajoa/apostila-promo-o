@@ -35,7 +35,7 @@ export function sanitizeAnalyticsEvent(input,siteId){
 async function anonymousToken(){
   const cached=globalCache.__maAnalyticsToken,now=Math.floor(Date.now()/1000);
   if(cached.token&&cached.expiresAt>now+90)return cached.token;
-  const response=await fetch(`${AUTH_URL}/token/anonymous`,{headers:{Accept:'application/json',Origin:'https://apostila-promo.vercel.app'},signal:AbortSignal.timeout(8000),cache:'no-store'});
+  const response=await fetch(`${AUTH_URL}/token/anonymous`,{headers:{Accept:'application/json',Origin:'https://apostila-promo.neuromargareth.com.br'},signal:AbortSignal.timeout(8000),cache:'no-store'});
   if(!response.ok)throw new Error(`analytics_auth_${response.status}`);
   const data=await response.json();if(!data.token)throw new Error('analytics_auth_missing_token');
   cached.token=data.token;cached.expiresAt=Number(data.expires_at||now+600);return cached.token;

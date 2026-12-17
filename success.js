@@ -63,8 +63,8 @@ function postPurchaseHtml(data) {
         <h2>Amplie as atividades de atenção e experiências sensoriais.</h2>
         <p>Pequenos Gigantes e Descubra os Sentidos continuam em suas páginas próprias, com checkout e entrega independentes.</p>
         <div class="post-offer-actions">
-          <a class="button button-primary button-large" href="https://pequenos-gigantes-ebook.vercel.app/" target="_blank" rel="noopener">Conhecer Pequenos Gigantes</a>
-          <a class="button button-accent button-large" href="https://descobrindo-os-cinco-sentidos.vercel.app/" target="_blank" rel="noopener">Conhecer Descubra os Sentidos</a>
+          <a class="button button-primary button-large" href="https://pequenos-gigantes-ebook.neuromargareth.com.br/" target="_blank" rel="noopener">Conhecer Pequenos Gigantes</a>
+          <a class="button button-accent button-large" href="https://descobrindo-os-cinco-sentidos.neuromargareth.com.br/" target="_blank" rel="noopener">Conhecer Descubra os Sentidos</a>
         </div>
         <small class="post-offer-note">Imagem promocional ilustrativa. Não representa depoimento real nem adiciona produtos automaticamente ao pedido.</small>
       </div>

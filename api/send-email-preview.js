@@ -15,7 +15,7 @@ export default async function handler(request, response) {
 
   try {
     const apiKey = String(process.env.RESEND_API_KEY || '').trim();
-    const siteUrl = String(process.env.SITE_URL || 'https://apostila-promo.vercel.app').trim().replace(/\/$/, '');
+    const siteUrl = String(process.env.SITE_URL || 'https://apostila-promo.neuromargareth.com.br').trim().replace(/\/$/, '');
     const result = await sendLibraryEmail({
       apiKey,
       to:PREVIEW_TO,

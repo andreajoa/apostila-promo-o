@@ -18,7 +18,7 @@ Projeto independente para vender 12 apostilas digitais por **R$ 5,10** cada, a c
 ## Variáveis de ambiente na Vercel
 
 ```env
-SITE_URL=https://apostila-promo.vercel.app
+SITE_URL=https://apostila-promo.neuromargareth.com.br
 STRIPE_SECRET_KEY=sk_live_...
 NEXT_PUBLIC_STRIPE_PUBLISHABLE_KEY=pk_live_...
 STRIPE_WEBHOOK_SECRET=whsec_...
@@ -33,7 +33,7 @@ A chave `EMAIL_FROM` precisa usar um remetente autorizado no provedor de e-mail.
 Crie um endpoint no Dashboard da Stripe apontando para:
 
 ```text
-https://apostila-promo.vercel.app/api/webhook
+https://apostila-promo.neuromargareth.com.br/api/webhook
 ```
 
 Selecione estes eventos:

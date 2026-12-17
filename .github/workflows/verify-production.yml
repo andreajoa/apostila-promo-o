@@ -17,7 +17,7 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          URL="https://apostila-promo.vercel.app"
+          URL="https://apostila-promo.neuromargareth.com.br"
           for attempt in {1..30}; do
             status=$(curl -L -sS -o /tmp/home.html -w '%{http_code}' "$URL/?verify=${GITHUB_SHA}" || true)
             echo "Tentativa $attempt: homepage HTTP $status"
@@ -34,7 +34,7 @@ jobs:
         run: |
           set -euo pipefail
           for name in a1 a2 a3 a4 b1 b2 b3 b4; do
-            URL="https://apostila-promo.vercel.app/assets/campaign-${name}.webp?verify=${GITHUB_SHA}"
+            URL="https://apostila-promo.neuromargareth.com.br/assets/campaign-${name}.webp?verify=${GITHUB_SHA}"
             status=""
             for attempt in {1..12}; do
               status=$(curl -L -sS -D /tmp/banner.headers -o /tmp/banner.webp -w '%{http_code}' "$URL" || true)
@@ -53,7 +53,7 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          URL="https://apostila-promo.vercel.app/favicon.ico?verify=${GITHUB_SHA}"
+          URL="https://apostila-promo.neuromargareth.com.br/favicon.ico?verify=${GITHUB_SHA}"
           status=$(curl -L -sS -D /tmp/favicon.headers -o /tmp/favicon.svg -w '%{http_code}' "$URL")
           echo "Favicon HTTP $status; bytes $(wc -c < /tmp/favicon.svg)"
           test "$status" = "200"

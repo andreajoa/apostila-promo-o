@@ -18,7 +18,7 @@ export const PRODUCTS = {
 export const BONUSES = {
   'atencao-em-jogo': { id:'atencao-em-jogo', name:'Atenção em Jogo', type:'app', url:'https://estimular-aten-o-sustentada.vercel.app/' },
   'historia-maluca': { id:'historia-maluca', name:'História Maluca', type:'app', url:'https://narrative-play-magic.vercel.app/' },
-  neurotriagem: { id:'neurotriagem', name:'NeuroTriagem Pro', type:'app', url:'https://teste-triagem-neurodesenvolvimental.vercel.app/' },
+  neurotriagem: { id:'neurotriagem', name:'NeuroTriagem Pro', type:'app', url:'https://teste-triagem.neuromargareth.com.br/' },
 };
 
 export const BUNDLE = { id:'colecao-completa', name:'Coleção Completa Margareth Almeida', description:'12 apostilas digitais organizadas por necessidade, com três recursos interativos de apoio.', amount:3700 };

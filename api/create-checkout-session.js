@@ -65,6 +65,8 @@ export default async function handler(request, response) {
     params.set('redirect_on_completion', 'always');
     params.set('locale', 'pt-BR');
     params.set('payment_method_types[0]', 'card');
+    params.set('payment_method_types[1]', 'pix');
+    params.set('payment_method_options[pix][expires_after_seconds]', '3600');
     params.set('customer_creation', 'always');
     params.set('customer_email', email);
     params.set('billing_address_collection', 'auto');
