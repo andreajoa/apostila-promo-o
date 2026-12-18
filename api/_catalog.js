@@ -16,8 +16,8 @@ export const PRODUCTS = {
 };
 
 export const BONUSES = {
-  'atencao-em-jogo': { id:'atencao-em-jogo', name:'Atenção em Jogo', type:'app', url:'https://estimular-aten-o-sustentada.vercel.app/' },
-  'historia-maluca': { id:'historia-maluca', name:'História Maluca', type:'app', url:'https://narrative-play-magic.vercel.app/' },
+  'atencao-em-jogo': { id:'atencao-em-jogo', name:'Atenção em Jogo', type:'app', url:'https://atencao-em-jogo.neuromargareth.com.br/' },
+  'historia-maluca': { id:'historia-maluca', name:'História Maluca', type:'app', url:'https://historia-maluca.neuromargareth.com.br/' },
   neurotriagem: { id:'neurotriagem', name:'NeuroTriagem Pro', type:'app', url:'https://teste-triagem.neuromargareth.com.br/' },
 };
 

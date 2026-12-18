@@ -77,8 +77,8 @@ function postPurchaseHtml(data) {
         <h2>Continue a prática com recursos interativos.</h2>
         <p>Atenção em Jogo e História Maluca podem complementar o uso das apostilas no celular, tablet ou computador.</p>
         <div class="post-offer-actions">
-          <a class="button button-primary" href="https://estimular-aten-o-sustentada.vercel.app/" target="_blank" rel="noopener">Abrir Atenção em Jogo</a>
-          <a class="button button-ghost" href="https://narrative-play-magic.vercel.app/" target="_blank" rel="noopener">Abrir História Maluca</a>
+          <a class="button button-primary" href="https://atencao-em-jogo.neuromargareth.com.br/" target="_blank" rel="noopener">Abrir Atenção em Jogo</a>
+          <a class="button button-ghost" href="https://historia-maluca.neuromargareth.com.br/" target="_blank" rel="noopener">Abrir História Maluca</a>
         </div>
         <small class="post-offer-note">Os recursos são ferramentas educativas e não substituem avaliação profissional.</small>
       </div>
