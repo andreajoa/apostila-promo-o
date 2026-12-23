@@ -313,7 +313,7 @@ async function submitLead(event) {
           currency:'BRL',
           num_items:1,
         });
-        window.dispatchEvent(new Event("ma:checkout"));return data.clientSecret;
+        window.dispatchEvent(new Event("ma:checkout"));try{const sid=String(data.clientSecret).split('_secret_')[0];if(/^cs_live_[a-zA-Z0-9]{18,160}$/.test(sid)){Object.defineProperty(window,'__maCheckoutSid',{value:sid,configurable:true});window.dispatchEvent(new CustomEvent('ma:session',{detail:sid}));}}catch{}return data.clientSecret;
       },
     });
 
