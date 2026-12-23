@@ -313,7 +313,7 @@ async function submitLead(event) {
           currency:'BRL',
           num_items:1,
         });
-        return data.clientSecret;
+        window.dispatchEvent(new Event("ma:checkout"));return data.clientSecret;
       },
     });
 
