@@ -99,6 +99,18 @@ async function recordPurchaseAnalytics(session, eventId) {
   }, SITE_ID);
 }
 
+async function forwardPaid(session, rawBody, signature) {
+  if (!session?.livemode || session.payment_status !== 'paid' || session.metadata?.ma_ok !== 'v2') return true;
+  try {
+    const r = await fetch('https://descobrindo-os-cinco-sentidos.neuromargareth.com.br/api/ma-conversions', {
+      method:'POST', redirect:'error', body:rawBody,
+      headers:{'content-type':'application/json','stripe-signature':signature},
+      signal:AbortSignal.timeout(9500)
+    });
+    return r.status === 204;
+  } catch { return false; }
+}
+
 export default async function handler(request, response) {
   if (request.method !== 'POST') {
     response.setHeader('Allow', 'POST');
@@ -126,6 +138,7 @@ export default async function handler(request, response) {
       const session = event.data?.object;
 
       if (!belongsToApostila(session)) {
+        if (!await forwardPaid(session, rawBody, signature)) return response.status(503).json({retry:true});
         return response.status(200).json({
           received:true,
           ignored:true,
@@ -151,6 +164,11 @@ export default async function handler(request, response) {
       }
     }
 
+    if (['checkout.session.completed','checkout.session.async_payment_succeeded'].includes(event.type)) {
+      const measured = await forwardPaid(event.data?.object, rawBody, signature);
+      if (!measured) console.warn('ma_measurement_pending',event.id);
+      return response.status(200).json({received:true,emailDelivered,analyticsRecorded,measured});
+    }
     return response.status(200).json({ received:true, emailDelivered, analyticsRecorded });
   } catch (error) {
     console.error('stripe_webhook_error', error);
